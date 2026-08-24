@@ -1,0 +1,111 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+  font-family: "Fjalla One", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+body {
+    position: relative;
+    top: 100px;
+    left: 250px;
+    width: 850px;
+    height: 328px;
+}
+header{
+    margin: 10px 10px 10px 20%;
+    font-size: 20px;
+    cursor: pointer;
+}
+a {
+    margin-right: 10px;
+    color: gray;
+}
+.button-login {
+    border: none;
+    margin-left: 10px;
+    font-size: 13px;
+    background-color: rgb(146, 233, 16);
+    height: 34px;
+    width: 60px;
+    border-radius: 20px;
+    color: white;
+}
+main {
+    display: inline-block;
+}
+sidebar {
+    display: inline-block;
+    width: 290px;
+    margin-left: 30px;
+}
+img {
+    max-height: 400px;
+   max-width: 496px;
+}
+p {
+    margin: 10px 0 10px 0;
+    font-weight: 600;
+    color: gray;
+    font-size: 19px;
+}
+h1 {
+    margin-bottom: 16px;
+    color: gray;
+    font-size: 40px;
+}
+.button-sidebar {
+    color:chartreuse;
+    font-size:18px;
+    border: none;
+    cursor: pointer;
+}
+button:hover {
+    opacity: .7;
+}
+button:active {
+    opacity: .4;
+}
+@media screen and (max-width:900px) {
+   body {
+    position: static;
+    top: 100px;
+    left: 250px;
+    width: auto;
+    height: auto;
+   text-align:center;
+   margin:22% 0 5px;
+   }
+   header {
+    display:none;
+   }
+   sidebar {
+    display: inline-block;
+    width: auto;
+    margin-left: unset;
+}
+img {
+    width: 95%;
+    height: auto;
+    position: relative;
+    margin: 0 auto;
+}
+p {
+    margin: 10px 0 20px 0;
+    font-weight: 600;
+    color: gray;
+    font-size: 135%;
+}
+h1 {
+    margin-bottom: 16px;
+    color: gray;
+    font-size: 240%;
+}
+.button-sidebar {
+    color:chartreuse;
+    font-size:25px;
+    border: none;
+    cursor: pointer;
+}
+}
